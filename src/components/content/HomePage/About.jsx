@@ -4,15 +4,15 @@ import './HomePage.css';
 function About() {
     return <div className="home-section">
         <h1>About</h1>
-        <h4 className="subheader">Software Engineer focused on cloud infrastructure, automation, and building reliable systems.</h4>
+        <h4 className="subheader">DevOps / platform engineer focused on CI/CD, infrastructure as code, and reliable systems.</h4>
         <div className="about-copy">
         <p> Hi, I'm Dante!
         </p>
         <p> 
-            I am a software engineer at Charter Communications (Spectrum), specializing in cloud infrastructure
-            and developer tooling. Through my role, I have worked across software engineering, cloud, and DevOps
-            teams, developing solutions involving Terraform, Kubernetes, CI/CD pipelines, and backend services.
-        </p>
+            I am a DevOps Engineer II at Charter Communications (Spectrum), where I build reusable GitLab CI/CD components,
+Terraform modules, and Kubernetes deployment tooling used by engineering teams across AWS and GCP. Before moving into
+DevOps, I worked across software engineering, cloud, and cybersecurity teams in Charter's rotational program.
+</p>
         
         <p>
             I hold a Master's degree in Computer Science from the University of Wisconsin–Madison, where I strengthened 
