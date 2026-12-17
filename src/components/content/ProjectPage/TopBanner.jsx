@@ -6,8 +6,7 @@ function TopBanner() {
             <p className="eyebrow">Selected Work</p>
             <h1>Projects</h1>
             <p>Here's a showcase of some projects I thought would be interesting to highlight. You can find
-                links to the Github repository (where applicable) and a link to a more detailed page on the project 
-                for each of the projects listed below.
+                a link to the GitHub repository (where applicable) for each of the projects listed below.
             </p>
         </div>
     );

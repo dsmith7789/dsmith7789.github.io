@@ -22,7 +22,7 @@ function Projects() {
             repoUrl="https://github.com/a-raghavan/CS740"
             imageUrl="/images/project_thumbnails/decentral_storage.png"
             imageAlt="Storage Service Analysis"
-            tech={["Python", "Java"]}
+            tech={["Python"]}
         />
         <ProjectSection
             title="Analysis of Popular Song Traits Over Time"
@@ -35,7 +35,7 @@ function Projects() {
             repoUrl="https://github.com/dsmith7789/CS784_Project"
             imageUrl="/images/project_thumbnails/spotify_analysis.png"
             imageAlt="Spotify Analysis"
-            tech={["Python", "Java"]}
+            tech={["Python"]}
         />
     </div>
     );
